@@ -1,0 +1,1 @@
+console.log("Qureshi Kameti Manager Started!");
